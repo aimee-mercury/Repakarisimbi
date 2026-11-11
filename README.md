@@ -1,2 +1,15 @@
-# Repakarisimbi
-Repa Karisimbi is a trusted provider of computers, laptops, and quality electronic devices, offering reliable technology solutions for individuals and businesses. We are committed to delivering quality products, excellent customer service, and technology that drives progress.
+Computers & Electronics Store
+Repa Karisimbi is a technology business specializing in selling computers, laptops, smartphones, and other electronic devices.
+
+Our website provides customers with an easy way to explore products, view prices, and find reliable technology solutions for personal and business use.
+
+Our Products:
+
+Computers and laptops
+Smartphones and tablets
+Computer accessories
+Networking equipment
+Printers and other electronics
+Our Goal: To provide quality technology products and excellent customer service.
+
+Repa Karisimbi Your Trusted Technology Partner.
