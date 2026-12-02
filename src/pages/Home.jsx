@@ -54,9 +54,10 @@ function Hero() {
           <p className="mb-6 inline-flex items-center gap-3 text-[10px] font-medium tracking-[.24em] text-cyan-100/75 sm:text-xs">
             <span className="h-px w-8 bg-gold" /> {t('Independent technology, thoughtfully chosen.')}
           </p>
-          <h1 className="font-display text-[clamp(3.2rem,8vw,7.3rem)] font-medium leading-[.9] tracking-[-.075em] text-white">
-            {t('Better tools.')}<br /><span className="text-white/45">{t('Bigger possibilities.')}</span>
+             <h1 className="font-display text-[clamp(2.5rem,6vw,5rem)] font-medium leading-[.95] tracking-[-.05em] text-white">
+            <span className="text-white/45">REPA KARISIMBI</span><br />{t('Got Better tools.')}<br />{t('With Bigger possibilities.')}
           </h1>
+       
           <p className="mt-7 max-w-xl text-sm leading-7 text-white/60 sm:text-base sm:leading-8">{t('Discover useful computers, phones and accessories, selected for the way you work and live. Get clear, personal guidance from our team in Kigali.')}</p>
           <div className="mt-8 flex flex-wrap gap-3">
             <a href="#completed-projects-title" className={btn}>{t('Explore completed projects')} <span className="ml-2" aria-hidden="true">↓</span></a>
